@@ -1,0 +1,3 @@
+Allure Cream an excellent moisturizer that can be kept in a small bottle and used whenever the situation requires it. Certain home remedies for dull skin have exfoliating properties and they gently remove the dead cells without the aggressive action of chemicals or artificial ingredients. Rice flour <a href="http://www.supplementadvise.com/allure-cream-reviews/">Allure Cream</a> mixed with orange juice and cucumber juice makes and excellent scrub. Each ingredient plays its part and acts towards a beautiful skin. The two types of juice can also be mixed with fuller’s earth in order to create.
+
+For more information >>> http://www.supplementadvise.com/allure-cream-reviews/
